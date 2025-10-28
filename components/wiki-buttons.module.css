@@ -1,0 +1,21 @@
+.button-bar {
+   display: flex;
+   flex-direction: row;
+   gap: 3rem;
+}
+
+.button-bar > button {
+   padding: 0 0.5rem;
+}
+
+.more-buttons {
+   display:flex;
+   flex-direction: row;
+   gap: 0.5rem;
+}
+
+/*
+footer button {
+   padding: 0 0.5rem;
+}
+*/
